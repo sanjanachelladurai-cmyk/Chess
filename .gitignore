@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.DS_Store
+artifacts/
+
+# Local environment overrides
+.env
+.env.local
+.env.*.local
+
+# Runtime data (users, history, completed matches)
+server/data/
